@@ -1,0 +1,8 @@
+{
+  "embeddingModel": "fast-all-MiniLM-L6-v2",
+  "indexIgnore": [
+    "node_modules",
+    ".git",
+    "dist"
+  ]
+}
